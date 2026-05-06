@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres_product_db
+    environment:
+      POSTGRES_DB: productdb
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: 12SJJ811@TLjbxcj
+    ports:
+      - "5432:5432"
+    restart: always
+
+  adminer:
+    image: adminer:latest
+    container_name: adminer_product
+    ports:
+      - "8090:8080"
+    restart: always

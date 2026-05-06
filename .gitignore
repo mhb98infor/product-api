@@ -1,0 +1,45 @@
+# ============================================================
+# MAVEN — dossier de build généré automatiquement
+# Inutile sur GitHub, se régénère avec "mvn package"
+# ============================================================
+target/
+*.class
+*.jar
+*.war
+
+# ============================================================
+# INTELLIJ IDEA — fichiers de configuration locale
+# Chaque développeur a sa propre config, pas besoin de partager
+# ============================================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ============================================================
+# SYSTÈME D'EXPLOITATION
+# ============================================================
+.DS_Store        # Mac
+Thumbs.db        # Windows
+desktop.ini
+
+# ============================================================
+# VARIABLES D'ENVIRONNEMENT
+# ⚠️ JAMAIS de mots de passe sur GitHub !
+# ============================================================
+.env
+*.env
+application-local.properties
+application-secret.properties
+
+# ============================================================
+# LOGS
+# ============================================================
+*.log
+logs/
+
+# ============================================================
+# SPRING BOOT
+# ============================================================
+spring-shell.log
